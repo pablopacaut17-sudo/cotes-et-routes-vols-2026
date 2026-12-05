@@ -2,5 +2,9 @@
  "2026-05-05": {
   "essais": 3,
   "raison": "trop peu de vols (9064, habituel 138386)"
+ },
+ "2026-10-06": {
+  "essais": 1,
+  "raison": "téléchargement ou calcul en échec"
  }
 }
