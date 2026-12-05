@@ -1,12 +1,12 @@
 {
  "annee": 2026,
- "jours_faits": 217,
- "jours_a_faire": 118,
+ "jours_faits": 221,
+ "jours_a_faire": 114,
  "jours_abandonnes": [
   "2026-05-05"
  ],
  "jours_sans_publication": 1,
- "taille_mo": 788.8,
- "dernier": "2026-08-07",
- "maj": "2026-12-05 17:04"
+ "taille_mo": 803.2,
+ "dernier": "2026-08-11",
+ "maj": "2026-12-05 17:13"
 }
